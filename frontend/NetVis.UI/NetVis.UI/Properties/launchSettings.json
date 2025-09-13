@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "NetVis.UI (Package)": {
+      "commandName": "MsixPackage"
+    },
+    "NetVis.UI (Unpackaged)": {
+      "commandName": "Project"
+    }
+  }
+}
